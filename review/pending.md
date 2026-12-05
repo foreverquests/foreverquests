@@ -1,14 +1,14 @@
 # ForeverScout review queue
 
-Forever **1.60.1.71139** vs Classic Era **1.15.9.70576** · updated 2026-12-04T23:15:13.831Z
-Data: [wago.tools](https://wago.tools). This run surfaced **0** new candidates.
+Forever **1.60.1.71309** vs Classic Era **1.15.9.71313** · updated 2026-12-05T22:42:00.570Z
+Data: [wago.tools](https://wago.tools). This run surfaced **1** new candidates.
 
 To publish: add the entry to `src/data.json` with the next free `idx` (never reuse/renumber), then delete it from `review/pending.json` (or leave it; state prevents re-surfacing).
 
 | Table | Forever rows | New | Changed |
 |---|---|---|---|
 | ItemSparse | 19403 | 5076 | 641 |
-| QuestV2 | 6626 | 1821 | 0 |
+| QuestV2 | 6627 | 1822 | 0 |
 | QuestLine | 3 | 3 | 0 |
 | AreaTable | 1404 | 192 | 6 |
 | Map | 78 | 20 | 0 |
@@ -571,7 +571,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 
 …and 5426 more in pending.json
 
-## Quest IDs (names aren't in client data) (1821)
+## Quest IDs (names aren't in client data) (1822)
 
 | ID | Status | Quest line | Wowhead |
 |---|---|---|---|
@@ -876,4 +876,4 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 92707 | new |  | https://www.wowhead.com/classic/quest=92707 |
 | 92708 | new |  | https://www.wowhead.com/classic/quest=92708 |
 
-…and 1521 more in pending.json
+…and 1522 more in pending.json

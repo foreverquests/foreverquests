@@ -106549,11 +106549,21 @@
    "build": "1.60.1.71139",
    "wowhead": "https://www.wowhead.com/classic/item=272432",
    "firstSeen": "2026-11-26"
+  },
+  {
+   "key": "quest:97267",
+   "kind": "quest",
+   "id": 97267,
+   "status": "new",
+   "label": "Quest #97267",
+   "build": "1.60.1.71309",
+   "wowhead": "https://www.wowhead.com/classic/quest=97267",
+   "firstSeen": "2026-12-05"
   }
  ],
- "foreverBuild": "1.60.1.71139",
- "eraBuild": "1.15.9.70576",
- "updated": "2026-12-04T23:15:13.831Z",
+ "foreverBuild": "1.60.1.71309",
+ "eraBuild": "1.15.9.71313",
+ "updated": "2026-12-05T22:42:00.570Z",
  "summary": {
   "ItemSparse": {
    "forever": 19403,
@@ -106562,9 +106572,9 @@
    "changed": 641
   },
   "QuestV2": {
-   "forever": 6626,
+   "forever": 6627,
    "era": 4807,
-   "new": 1821,
+   "new": 1822,
    "changed": 0
   },
   "QuestLine": {
