@@ -1,7 +1,7 @@
 # ForeverScout review queue
 
-Forever **1.60.1.71309** vs Classic Era **1.15.9.71313** · updated 2026-12-08T05:01:11.259Z
-Data: [wago.tools](https://wago.tools). This run surfaced **0** new candidates.
+Forever **1.60.1.71346** vs Classic Era **1.15.9.71313** · updated 2026-12-09T01:51:30.129Z
+Data: [wago.tools](https://wago.tools). This run surfaced **2** new candidates.
 
 To publish: add the entry to `src/data.json` with the next free `idx` (never reuse/renumber), then delete it from `review/pending.json` (or leave it; state prevents re-surfacing).
 
@@ -11,7 +11,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | QuestV2 | 6627 | 1822 | 0 |
 | QuestLine | 3 | 3 | 0 |
 | AreaTable | 1404 | 192 | 6 |
-| Map | 78 | 20 | 0 |
+| Map | 80 | 22 | 0 |
 | LFGDungeons | 76 | 9 | 0 |
 
 ## Dungeons / raids (9)
@@ -28,7 +28,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 3270 | new | The Drowned City | null-null |
 | 3275 | new | Krol'dok Stronghold | null-null |
 
-## Maps (20)
+## Maps (22)
 
 | ID | Status | Name | Players |
 |---|---|---|---|
@@ -52,6 +52,8 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 2994 | new | Alcaz Prison | 0 |
 | 3001 | new | The Shaper's Terrace | 0 |
 | 3039 | new | Krol'dok Stronghold | 0 |
+| 2981 | new | Hyjal Summit | 0 |
+| 3052 | new | The Barrow Deeps | 0 |
 
 ## Zones / areas (198)
 

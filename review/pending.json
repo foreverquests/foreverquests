@@ -106559,11 +106559,37 @@
    "build": "1.60.1.71309",
    "wowhead": "https://www.wowhead.com/classic/quest=97267",
    "firstSeen": "2026-12-05"
+  },
+  {
+   "key": "map:2981",
+   "kind": "map",
+   "id": 2981,
+   "status": "new",
+   "label": "Hyjal Summit",
+   "name": "Hyjal Summit",
+   "instanceType": 2,
+   "maxPlayers": 0,
+   "build": "1.60.1.71346",
+   "firstSeen": "2026-12-09",
+   "published": true
+  },
+  {
+   "key": "map:3052",
+   "kind": "map",
+   "id": 3052,
+   "status": "new",
+   "label": "The Barrow Deeps",
+   "name": "The Barrow Deeps",
+   "instanceType": 2,
+   "maxPlayers": 0,
+   "build": "1.60.1.71346",
+   "firstSeen": "2026-12-09",
+   "published": true
   }
  ],
- "foreverBuild": "1.60.1.71309",
+ "foreverBuild": "1.60.1.71346",
  "eraBuild": "1.15.9.71313",
- "updated": "2026-12-08T05:01:11.259Z",
+ "updated": "2026-12-09T01:51:30.129Z",
  "summary": {
   "ItemSparse": {
    "forever": 19403,
@@ -106590,9 +106616,9 @@
    "changed": 6
   },
   "Map": {
-   "forever": 78,
+   "forever": 80,
    "era": 59,
-   "new": 20,
+   "new": 22,
    "changed": 0
   },
   "LFGDungeons": {

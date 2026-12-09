@@ -438,3 +438,7 @@
 - [Zone] Alcaz Prison (idx 449)
 - [Zone] The Shaper's Terrace (idx 450)
 - [Zone] Krol'dok Stronghold (idx 451)
+
+## 2026-12-09 · Forever 1.60.1.71346
+
+- [Map] The Barrow Deeps (idx 452)

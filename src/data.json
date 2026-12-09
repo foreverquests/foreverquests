@@ -6292,6 +6292,19 @@
       "unknown": "Found in datamined game files; details may change before launch.",
       "auto": "zone:16842",
       "idx": 451
+    },
+    {
+      "slug": "the-barrow-deeps",
+      "name": "The Barrow Deeps",
+      "type": "Map",
+      "patch": "launch",
+      "desc": "New map found in the Forever 1.60.1.71346 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "map:3052",
+      "idx": 452
     }
   ],
   "patches": [
