@@ -1,17 +1,17 @@
 # ForeverScout review queue
 
-Forever **1.60.1.71346** vs Classic Era **1.15.9.71313** · updated 2026-12-14T06:26:15.157Z
-Data: [wago.tools](https://wago.tools). This run surfaced **0** new candidates.
+Forever **1.60.1.71427** vs Classic Era **1.15.9.71313** · updated 2026-12-15T12:39:53.527Z
+Data: [wago.tools](https://wago.tools). This run surfaced **270** new candidates.
 
 To publish: add the entry to `src/data.json` with the next free `idx` (never reuse/renumber), then delete it from `review/pending.json` (or leave it; state prevents re-surfacing).
 
 | Table | Forever rows | New | Changed |
 |---|---|---|---|
-| ItemSparse | 19403 | 5076 | 641 |
-| QuestV2 | 6627 | 1822 | 0 |
+| ItemSparse | 19466 | 5139 | 641 |
+| QuestV2 | 6711 | 1906 | 0 |
 | QuestLine | 3 | 3 | 0 |
-| AreaTable | 1404 | 192 | 6 |
-| Map | 80 | 22 | 0 |
+| AreaTable | 1421 | 209 | 6 |
+| Map | 81 | 23 | 0 |
 | LFGDungeons | 76 | 9 | 0 |
 
 ## Dungeons / raids (9)
@@ -28,7 +28,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 3270 | new | The Drowned City | null-null |
 | 3275 | new | Krol'dok Stronghold | null-null |
 
-## Maps (22)
+## Maps (23)
 
 | ID | Status | Name | Players |
 |---|---|---|---|
@@ -54,8 +54,9 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 3039 | new | Krol'dok Stronghold | 0 |
 | 2981 | new | Hyjal Summit | 0 |
 | 3052 | new | The Barrow Deeps | 0 |
+| 3049 | new | Archimonde's Fall | 0 |
 
-## Zones / areas (198)
+## Zones / areas (215)
 
 | ID | Status | Name |
 |---|---|---|
@@ -257,6 +258,23 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 17311 | new | Blackmaw Grove |
 | 17312 | new | Blackmaw Stillwater |
 | 17313 | new | Bonesnout's Thicket |
+| 16587 | new | Southern Peaks |
+| 16590 | new | Verdant Labyrinth |
+| 16597 | new | Hyjal Summit |
+| 16805 | new | The Undergrove |
+| 16871 | new | The Barrow Deeps |
+| 17179 | new | Shimmering Cavern |
+| 17180 | new | The Barrow Deeps |
+| 17181 | new | Vor'danar Prison |
+| 17182 | new | Vault of Chains |
+| 17183 | new | Blackmaw Den |
+| 17184 | new | Seat of the Raven |
+| 17185 | new | Fungi Forest |
+| 17186 | new | Lucent Grotto |
+| 17187 | new | Silken Hollow |
+| 17188 | new | Lair of the Seer |
+| 17189 | new | The Shadow Expanse |
+| 16870 | new | Archimonde's Fall |
 
 ## Quest lines (3)
 
@@ -266,7 +284,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 6026 | new | Toxic Soil | 0 |
 | 6293 | new | PvP Season Journey | 0 |
 
-## Items (5726)
+## Items (5789)
 
 | ID | Status | Name | Quality | iLvl | Req | Changes |
 |---|---|---|---|---|---|---|
@@ -571,9 +589,9 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 15109 | changed | Staff of Soran'ruk | Rare | 25 | 0 | OverallQualityID: 2→3 |
 | 15401 | changed | Welldrip Gloves | Uncommon | 14 | 0 | OverallQualityID: 1→2 |
 
-…and 5426 more in pending.json
+…and 5489 more in pending.json
 
-## Quest IDs (names aren't in client data) (1822)
+## Quest IDs (names aren't in client data) (1906)
 
 | ID | Status | Quest line | Wowhead |
 |---|---|---|---|
@@ -878,4 +896,4 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 92707 | new |  | https://www.wowhead.com/classic/quest=92707 |
 | 92708 | new |  | https://www.wowhead.com/classic/quest=92708 |
 
-…and 1522 more in pending.json
+…and 1606 more in pending.json

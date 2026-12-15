@@ -6305,6 +6305,145 @@
       "unknown": "Found in datamined game files; details may change before launch.",
       "auto": "map:3052",
       "idx": 452
+    },
+    {
+      "slug": "peculiar-fungus",
+      "name": "Peculiar Fungus",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266138",
+      "idx": 453,
+      "img": "571319.webp"
+    },
+    {
+      "slug": "incendius-fury",
+      "name": "Incendius' Fury",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266139",
+      "idx": 454,
+      "img": "132093.webp"
+    },
+    {
+      "slug": "scholomance-ritual-candle",
+      "name": "Scholomance Ritual Candle",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266140",
+      "idx": 455,
+      "img": "2061718.webp"
+    },
+    {
+      "slug": "radiant-power-crystal",
+      "name": "Radiant Power Crystal",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266141",
+      "idx": 456,
+      "img": "1379222.webp"
+    },
+    {
+      "slug": "smoldering-hide-of-the-beast",
+      "name": "Smoldering Hide of the Beast",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266142",
+      "idx": 457,
+      "img": "1377085.webp"
+    },
+    {
+      "slug": "hexxed-cloth",
+      "name": "Hexxed Cloth",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 80, requires level 1) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266143",
+      "idx": 458,
+      "img": "5931420.webp"
+    },
+    {
+      "slug": "twisted-bough-of-the-world-tree",
+      "name": "Twisted Bough of the World Tree",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 62, requires level 60) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266151",
+      "idx": 459,
+      "img": "7957679.webp"
+    },
+    {
+      "slug": "bough-of-the-world-tree",
+      "name": "Bough of the World Tree",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Epic item (item level 65, requires level 60) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266152",
+      "idx": 460,
+      "img": "7957679.webp"
+    },
+    {
+      "slug": "taldramir-the-whispering-wood",
+      "name": "Taldramir, the Whispering Wood",
+      "type": "Item",
+      "patch": "launch",
+      "desc": "New Legendary item (item level 65, requires level 60) found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "item:266153",
+      "idx": 461,
+      "img": "7957679.webp"
+    },
+    {
+      "slug": "archimonde-s-fall",
+      "name": "Archimonde's Fall",
+      "type": "Zone",
+      "patch": "launch",
+      "desc": "New zone found in the Forever 1.60.1.71427 game files.",
+      "src": [
+        "G"
+      ],
+      "unknown": "Found in datamined game files; details may change before launch.",
+      "auto": "zone:16870",
+      "idx": 462
     }
   ],
   "patches": [

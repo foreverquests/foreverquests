@@ -442,3 +442,16 @@
 ## 2026-12-09 · Forever 1.60.1.71346
 
 - [Map] The Barrow Deeps (idx 452)
+
+## 2026-12-15 · Forever 1.60.1.71427
+
+- [Item] Peculiar Fungus (idx 453)
+- [Item] Incendius' Fury (idx 454)
+- [Item] Scholomance Ritual Candle (idx 455)
+- [Item] Radiant Power Crystal (idx 456)
+- [Item] Smoldering Hide of the Beast (idx 457)
+- [Item] Hexxed Cloth (idx 458)
+- [Item] Twisted Bough of the World Tree (idx 459)
+- [Item] Bough of the World Tree (idx 460)
+- [Item] Taldramir, the Whispering Wood (idx 461)
+- [Zone] Archimonde's Fall (idx 462)
