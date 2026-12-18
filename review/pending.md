@@ -1,14 +1,14 @@
 # ForeverScout review queue
 
-Forever **1.60.1.71427** vs Classic Era **1.15.9.71313** · updated 2026-12-17T20:33:51.334Z
-Data: [wago.tools](https://wago.tools). This run surfaced **0** new candidates.
+Forever **1.60.1.71542** vs Classic Era **1.15.9.71313** · updated 2026-12-18T20:31:07.880Z
+Data: [wago.tools](https://wago.tools). This run surfaced **305** new candidates.
 
 To publish: add the entry to `src/data.json` with the next free `idx` (never reuse/renumber), then delete it from `review/pending.json` (or leave it; state prevents re-surfacing).
 
 | Table | Forever rows | New | Changed |
 |---|---|---|---|
-| ItemSparse | 19466 | 5139 | 641 |
-| QuestV2 | 6711 | 1906 | 0 |
+| ItemSparse | 19470 | 5141 | 641 |
+| QuestV2 | 6715 | 1910 | 0 |
 | QuestLine | 3 | 3 | 0 |
 | AreaTable | 1421 | 209 | 6 |
 | Map | 81 | 23 | 0 |
@@ -284,7 +284,7 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 6026 | new | Toxic Soil | 0 |
 | 6293 | new | PvP Season Journey | 0 |
 
-## Items (5789)
+## Items (5791)
 
 | ID | Status | Name | Quality | iLvl | Req | Changes |
 |---|---|---|---|---|---|---|
@@ -589,9 +589,9 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 15109 | changed | Staff of Soran'ruk | Rare | 25 | 0 | OverallQualityID: 2→3 |
 | 15401 | changed | Welldrip Gloves | Uncommon | 14 | 0 | OverallQualityID: 1→2 |
 
-…and 5489 more in pending.json
+…and 5491 more in pending.json
 
-## Quest IDs (names aren't in client data) (1906)
+## Quest IDs (names aren't in client data) (1910)
 
 | ID | Status | Quest line | Wowhead |
 |---|---|---|---|
@@ -896,4 +896,4 @@ To publish: add the entry to `src/data.json` with the next free `idx` (never reu
 | 92707 | new |  | https://www.wowhead.com/classic/quest=92707 |
 | 92708 | new |  | https://www.wowhead.com/classic/quest=92708 |
 
-…and 1606 more in pending.json
+…and 1610 more in pending.json
