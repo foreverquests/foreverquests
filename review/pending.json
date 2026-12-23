@@ -73769,20 +73769,6 @@
    "firstSeen": "2026-10-16"
   },
   {
-   "key": "item:286415",
-   "kind": "item",
-   "id": 286415,
-   "status": "new",
-   "label": "Reliquary of Tyr",
-   "name": "Reliquary of Tyr",
-   "quality": "Epic",
-   "itemLevel": 1,
-   "reqLevel": 0,
-   "build": "1.60.1.70245",
-   "wowhead": "https://www.wowhead.com/classic/item=286415",
-   "firstSeen": "2026-10-16"
-  },
-  {
    "key": "item:286424",
    "kind": "item",
    "id": 286424,
@@ -108587,11 +108573,25 @@
    "build": "1.60.1.71542",
    "wowhead": "https://www.wowhead.com/classic/quest=100489",
    "firstSeen": "2026-12-18"
+  },
+  {
+   "key": "item:286415",
+   "kind": "item",
+   "id": 286415,
+   "status": "new",
+   "label": "Reliquary of Tyr",
+   "name": "Reliquary of Tyr",
+   "quality": "Rare",
+   "itemLevel": 1,
+   "reqLevel": 0,
+   "build": "1.60.1.71619",
+   "wowhead": "https://www.wowhead.com/classic/item=286415",
+   "firstSeen": "2026-12-23"
   }
  ],
- "foreverBuild": "1.60.1.71542",
+ "foreverBuild": "1.60.1.71619",
  "eraBuild": "1.15.9.71313",
- "updated": "2026-12-22T21:27:39.812Z",
+ "updated": "2026-12-23T21:19:07.938Z",
  "summary": {
   "ItemSparse": {
    "forever": 19470,
