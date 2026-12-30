@@ -1,6 +1,6 @@
 # ForeverScout review queue
 
-Forever **1.60.1.71619** vs Classic Era **1.15.9.71313** · updated 2026-12-29T22:13:09.853Z
+Forever **1.60.1.71619** vs Classic Era **1.15.9.71313** · updated 2026-12-30T23:38:06.736Z
 Data: [wago.tools](https://wago.tools). This run surfaced **0** new candidates.
 
 To publish: add the entry to `src/data.json` with the next free `idx` (never reuse/renumber), then delete it from `review/pending.json` (or leave it; state prevents re-surfacing).
